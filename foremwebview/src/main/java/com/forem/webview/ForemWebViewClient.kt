@@ -65,7 +65,7 @@ class ForemWebViewClient(
     /**
      * Function which gets called when user is logged-in successfully.
      *
-     * @param userId unique user if associated with current user.
+     * @param userId unique user id associated with current user.
      */
     fun userLoggedIn(userId: Int) {
         this.userId = userId
@@ -91,7 +91,7 @@ class ForemWebViewClient(
      * This function gets called from [AndroidWebViewBridge] whenever some information needs to be
      * sent to the website from the android device.
      *
-     * @param type can be either podcast of video.
+     * @param type can be either podcast or video.
      * @param message contains the information along with actions which needs to be sent.
      */
     fun sendBridgeMessage(type: BridgeMessageType, message: Map<String, Any>) {

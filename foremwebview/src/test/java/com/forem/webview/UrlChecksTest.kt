@@ -84,7 +84,7 @@ class UrlChecksTest {
         assertThat(result).isEqualTo(UrlType.OAUTH_LINK)
     }
 
-    // This is a very weird edge case because teh test case has been written correctly but
+    // This is a very weird edge case because the test case has been written correctly but
     // still the test is failing. The same scenario does work perfectly in application. This has
     // been proved in `testUrlChecks_checkUrlIsCorrect_checkForValidUrl2_returnsFalse` too.
     @Test

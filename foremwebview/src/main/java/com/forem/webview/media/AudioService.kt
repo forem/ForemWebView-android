@@ -247,7 +247,7 @@ class AudioService : LifecycleService() {
      * Plays the podcast on main thread.
      *
      * @param audioUrl the url of the podcast.
-     * @param seconds starting time of the padcast.
+     * @param seconds starting time of the podcast.
      */
     fun play(audioUrl: String?, seconds: String?) {
         if (currentPodcastUrl != audioUrl) {
@@ -276,7 +276,7 @@ class AudioService : LifecycleService() {
     /**
      * Function to mute the podcast.
      *
-     * @param muted the url of the podcast.
+     * @param muted whether the podcast should be muted.
      */
     @MainThread
     fun mute(muted: String?) {

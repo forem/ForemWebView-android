@@ -26,11 +26,11 @@ object UrlChecks {
     )
 
     /**
-     * Function which determines the url type w.r.t. to host url.
+     * Function which determines the url type w.r.t. host url.
      *
      * @param url which will get compared with the host.
      * @param host is the main url for comparison.
-     * @return an emum described within from [UrlType]
+     * @return an enum described within [UrlType]
      */
     @SuppressLint("DefaultLocale")
     fun getURLType(url: String, host: String): UrlType {
@@ -59,10 +59,10 @@ object UrlChecks {
     }
 
     /**
-     * Checks if text is correct valid url or not.
+     * Checks if text is a valid url or not.
      * @param url which needs to be checked.
      * @throws MalformedURLException or URISyntaxException or Exception if url is not valid.
-     * @return true if its a valid url.
+     * @return true if it's a valid url.
      */
     fun checkUrlIsCorrect(url: String): Boolean {
         return try {

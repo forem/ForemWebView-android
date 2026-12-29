@@ -24,7 +24,7 @@ class AndroidWebViewBridge(
 
     private var timer: Timer? = null
 
-    // This queue maintains the list of all pending actions that needs to be executed by
+    // This queue maintains the list of all pending actions that need to be executed by
     // AudioService. If we do not use this list and audioService is null then some of the actions
     // may fail.
     private val pendingPodcastActionsQueue: Queue<String> = LinkedList()
@@ -86,7 +86,7 @@ class AndroidWebViewBridge(
      * Function which gets triggered when user does any action related to podcast.
      *
      * @param message contains information related to podcast like its url, play action, pause
-     *    action, title, etc. which can be used to load th podcast in audio service.
+     *    action, title, etc. which can be used to load the podcast in audio service.
      */
     @JavascriptInterface
     fun podcastMessage(message: String) {

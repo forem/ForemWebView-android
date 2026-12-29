@@ -36,7 +36,7 @@ class VideoPlayerActivity : AppCompatActivity(), Player.Listener {
          *
          * @param context the source activity context.
          * @param url the video which needs to be played.
-         * @param time the time at video the video should start from.
+         * @param time the time from which the video should start.
          * @return the intent for [VideoPlayerActivity] with extras.
          */
         fun newInstance(context: Context, url: String, time: String): Intent {

@@ -5,7 +5,7 @@ This is the official repository for the ForemWebView-android library which is us
 
 ## Design ethos
 
-ForemWebView-android is a [WebView](https://developer.android.com/guide/webapps/webview) based library designed specifically keeping in mind the [Forem Android App](https://github.com/forem/forem-android). This library can be used by an other app to use instance of a [forem](https://forem.com/) in their own android app.
+ForemWebView-android is a [WebView](https://developer.android.com/guide/webapps/webview) based library designed specifically keeping in mind the [Forem Android App](https://github.com/forem/forem-android). This library can be used by another app to use an instance of a [forem](https://forem.com/) in their own android app.
 
 
 ## Setting up the library
